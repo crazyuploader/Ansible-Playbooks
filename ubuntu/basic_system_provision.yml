@@ -26,6 +26,7 @@
         - btop
         - bmon
         - ca-certificates
+        - conntrack
         - curl
         - ccze
         - dnsutils
